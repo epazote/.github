@@ -16,6 +16,5 @@ Use the [configuration examples](https://github.com/epazote/epazote#basic-exampl
 
 - [Epazote](https://github.com/epazote/epazote) monitors HTTP services, runs recovery actions, and exports Prometheus metrics.
 - [Homebrew tap](https://github.com/epazote/homebrew-tap) provides a Homebrew formula for Epazote.
-- [Scheduler](https://github.com/epazote/scheduler) is a small Go package for running functions at regular intervals.
 
 Visit [epazote.io](https://epazote.io) for project information. Report bugs or suggest improvements in the [Epazote issue tracker](https://github.com/epazote/epazote/issues).
